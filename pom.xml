@@ -101,7 +101,7 @@
         <judo-meta-asm-version>1.1.4.20261209_043335_36b313c0_develop</judo-meta-asm-version>
         <judo-meta-expression-version>1.0.5.20261209_043805_e80cf2f4_develop</judo-meta-expression-version>
         <judo-meta-expression-psm-version>1.0.5.20261209_044302_137edf61_develop</judo-meta-expression-psm-version>
-        <judo-meta-expression-asm-version>1.0.5.20261209_044225_1cb98ce3_develop</judo-meta-expression-asm-version>
+        <judo-meta-expression-asm-version>1.0.5.20261216_001229_17211c2c_develop</judo-meta-expression-asm-version>
         <judo-meta-keycloak-version>1.0.1.20261209_043547_081a6149_develop</judo-meta-keycloak-version>
         <judo-meta-measure-version>1.0.2.20261209_042715_2027c0bc_develop</judo-meta-measure-version>
         <judo-meta-liquibase-version>1.0.2.20261209_042755_bb343b71_develop</judo-meta-liquibase-version>
