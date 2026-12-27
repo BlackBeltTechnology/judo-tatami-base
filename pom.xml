@@ -52,6 +52,7 @@
         <deployOnly>false</deployOnly>
 
         <osgi-default-import>
+            com.google.common.*;version="[30.0,34)",
             org.osgi.framework;version="[1.8,2.0)",
             !lombok,
             org.slf4j;version="[1.6,3)",
