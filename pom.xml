@@ -76,7 +76,7 @@
         <judo.test.comparison.enabled>true</judo.test.comparison.enabled>
         <judo.test.comparison.mode>STRICT</judo.test.comparison.mode>
         <judo.test.comparison.maxDifferences>50</judo.test.comparison.maxDifferences>
-        <lombok-version>1.18.34</lombok-version>
+        <lombok-version>1.18.48</lombok-version>
 
         <karaf-version>4.4.7</karaf-version>
         <pax-exam-version>4.13.5</pax-exam-version>
@@ -119,7 +119,7 @@
         <sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
         <sonar.language>java</sonar.language>
         <sonar.java.source>${java.version}</sonar.java.source>
-        <jacoco.version>0.8.12</jacoco.version>
+        <jacoco.version>0.8.16</jacoco.version>
 
         <!-- Zeta Framework -->
         <judo-zeta-version>1.0.0.20261229_015119_b02a7b54_develop</judo-zeta-version>
@@ -208,7 +208,7 @@
         <dependency>
             <groupId>org.mockito</groupId>
             <artifactId>mockito-core</artifactId>
-            <version>4.8.0</version>
+            <version>5.25.0</version>
             <scope>test</scope>
         </dependency>
 
@@ -659,6 +659,9 @@
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-compiler-plugin</artifactId>
                     <version>3.10.1</version>
+                    <configuration>
+                        <proc>full</proc>
+                    </configuration>
                 </plugin>
 
                 <plugin>

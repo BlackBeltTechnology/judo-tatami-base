@@ -201,7 +201,7 @@ Architecture diagrams live in `images/`.
 - **Eclipse EMF** — Ecore-based metamodel and model framework (EObjects, Resources, URIs)
 - **JUDO Zeta** (`zeta.annotations`, `zeta.transformation-core`, `zeta.common`) — annotated-Java transformation engine running beside Epsilon
 - **OSGi** (6.0.0) — Module system for service registration, discovery, and lifecycle management
-- **Lombok** (1.18.34) — `@Slf4j`, `@Builder`, `@Getter`, `@NonNull` annotations throughout
+- **Lombok** (1.18.48) — `@Slf4j`, `@Builder`, `@Getter`, `@NonNull` annotations throughout
 - **Google Guava** (30.0) — Collections, hashing utilities
 
 ### Metamodel dependencies
@@ -218,7 +218,7 @@ language). The `*.northwind` variants supply the demo model every test loads.
 - **TestContainers** — PostgreSQL, HSQL and YugabyteDB containers for `rdbms2liquibase` integration tests
 - **Atomikos** — Transaction manager for integration tests
 - **jvm-profiler** + **langchain4j** — Sampling profiler and LLM hotspot analysis behind the `performance` profile
-- **JaCoCo** (0.8.12) — Code coverage
+- **JaCoCo** (0.8.16) — Code coverage
 - **SonarQube** — Static analysis (host: sonar.judo.technology)
 
 ## Development environment
