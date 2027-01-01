@@ -1,0 +1,6 @@
+[
+  {
+    "path": "judo-tatami-asm2query/src/main/resources/claude",
+    "reason": "Vendored assistant payload, packaged as a product artifact"
+  }
+]
