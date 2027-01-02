@@ -1,5 +1,7 @@
 package hu.blackbelt.judo.tatami.test.profiler;
 
+import java.util.Locale;
+
 /**
  * Represents a CPU hotspot identified from a profile.
  *
@@ -13,6 +15,6 @@ public record Hotspot(String method, long samples, double percentage) {
      * Returns a formatted string representation suitable for display.
      */
     public String toDisplayString() {
-        return String.format("%5.1f%% (%d samples) %s", percentage, samples, method);
+        return String.format(Locale.ROOT, "%5.1f%% (%d samples) %s", percentage, samples, method);
     }
 }
