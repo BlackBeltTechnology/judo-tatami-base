@@ -5,7 +5,7 @@ JVM profiling infrastructure, JUnit 5 extensions, stacktrace sample filters, and
 | File | Purpose |
 | --- | --- |
 | `CLAUDE.md` | Claude memory context tracker file for session history within the profiler package. |
-| `Hotspot.java` | Record representing an identified CPU hotspot with method name, sample count, and percentage; exports `toDisplayString()`. |
+| `Hotspot.java` | Record representing an identified CPU hotspot with method name, sample count, and percentage; exports `toDisplayString()`, formatted with `Locale.ROOT` (JDK 25 uses a comma for `en_HU`). |
 | `JvmProfilerBridge.java` | Reads and filters Uber `jvm-profiler` JSON output (`Stacktrace.json`, `CpuAndMemory.json`) by epoch timestamp window; computes `JvmMetricsDelta`. |
 | `Profile.java` | JUnit 5 test annotation triggering `ProfilingExtension` at class or method level with configurable `thresholdMs`. |
 | `ProfileAnalyzer.java` | Parses collapsed stack profiles into sorted `Hotspot` records; exports `analyze()` and `truncateForLlm()`. |
