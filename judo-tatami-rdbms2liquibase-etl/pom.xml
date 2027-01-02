@@ -119,6 +119,14 @@
 			<scope>test</scope>
 		</dependency>
 
+		<!-- optional in liquibase-core, but JDK 25 ServiceLoader fails on its YAML parsers without it; keep the version liquibase-core declares -->
+		<dependency>
+			<groupId>org.yaml</groupId>
+			<artifactId>snakeyaml</artifactId>
+			<version>1.27</version>
+			<scope>test</scope>
+		</dependency>
+
 		<dependency>
 			<groupId>hu.blackbelt.judo.tatami</groupId>
 			<artifactId>judo-tatami-psm2asm</artifactId>
